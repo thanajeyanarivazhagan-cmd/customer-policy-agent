@@ -45,6 +45,3 @@ Both passed after I changed the agent's rules. The full set was not rerun after 
 - Tickets are saved, but nobody is notified.
 - Orders have no expected delivery date, so lateness cannot be checked.
 - Free-tier chats may be used by Google, so do not enter real personal data.
-
-## Credit
-Built with AI assistance (Claude) for the starter code and guidance. I set it up, ran it and tested it.
